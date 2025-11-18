@@ -1,0 +1,102 @@
+/* Zera margens do body para o footer encostar */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* FOOTER */
+footer {
+  width: 100%;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 50px 20px 20px 20px; /* cima, lados, baixo */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box; /* garante que padding não estoura a largura */
+}
+
+/* CONTEÚDO INTERNO */
+footer .footer-conteudo {
+  width: 100%;
+  max-width: 1250px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+footer .coluna {
+  flex: 1;
+  min-width: 260px;
+  max-width: 350px;
+}
+
+/* LOGO */
+footer img {
+  width: 70px;
+  margin-bottom: 12px;
+}
+
+/* TITULOS */
+footer h6 {
+  font-size: 20px;
+  margin-bottom: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+/* TEXTOS */
+footer p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  color: #cbd5e1;
+}
+
+/* LINKS */
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer ul li {
+  font-size: 15px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+}
+
+footer ul li:hover {
+  color: #38bdf8;
+  transform: translateX(4px);
+}
+
+/* DIREITOS */
+footer .direitos {
+  margin-top: 40px;
+  border-top: 1px solid #1e293b;
+  padding-top: 18px;
+  font-size: 14px;
+  color: #94a3b8;
+  text-align: center;
+  width: 100%;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  footer .footer-conteudo {
+    justify-content: center;
+    text-align: center;
+  }
+
+  footer .coluna {
+    max-width: none;
+  }
+
+  footer ul li {
+    text-align: center;
+  }
+}

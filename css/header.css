@@ -1,0 +1,127 @@
+/* ----------- DESKTOP DEFAULT ----------- */
+header {
+  margin: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#menu-toggle {
+  display: none; /* só aparece no celular */
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Área da logo */
+#header-direita {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#logo {
+  width: 44px;
+  height: 44px;
+}
+
+/* Títulos */
+#header-direita div {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+#header-direita-titulo {
+  font-size: 20px;
+  font-weight: bolder;
+  margin: 0;
+}
+
+#header-direita-paragrafo {
+  margin: 0;
+  font-size: 14px;
+  color: #777;
+}
+
+/* ----------- MENU DESKTOP ----------- */
+#header-esquerda {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+#header-esquerda a {
+  text-decoration: none;
+  color: #777;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+#header-esquerda a:hover {
+  color: #00a66c;
+}
+
+/* Botão verde */
+.btn_verde {
+  padding: 12px 14px;
+  background-color: #008528;
+  color: #FFF;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+  display: flex;
+  align-items: center;
+}
+
+.btn_verde:hover {
+  background-color: #FFF;
+  color: #00a63a;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+}
+
+/* ----------------------------------------- */
+/*               RESPONSIVO                  */
+/* ----------------------------------------- */
+
+@media (max-width: 768px) {
+
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  /* mostra botão hambúrguer */
+  #menu-toggle {
+    display: block;
+  }
+
+  /* esconde menu até abrir */
+  #header-esquerda {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    background: white;
+    flex-direction: column;
+    width: 200px;
+    padding: 20px;
+    gap: 15px;
+    display: none; /* escondido inicialmente */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+  }
+
+  #header-esquerda a,
+  #header-esquerda button {
+    width: 100%;
+    text-align: left;
+  }
+}
+
+/* Quando abrir o menu */
+#header-esquerda.show {
+  display: flex !important;
+}

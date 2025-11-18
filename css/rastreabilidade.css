@@ -1,0 +1,171 @@
+/* ============================= */
+/* SECTION — RASTREABILIDADE     */
+/* ============================= */
+
+#rastreabilidade {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 80px;
+  gap: 50px;
+  background: #f7fdf7;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+/* ============================= */
+/* LADO ESQUERDO                 */
+/* ============================= */
+
+#rastreabilidade-esquerda {
+  width: 55%;
+}
+
+#rastreabilidade-esquerda h3 {
+  font-size: 2rem;
+  margin-bottom: 14px;
+  color: #1f5e1f;
+}
+
+#rastreabilidade-esquerda p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* Lista */
+#rastreabilidade-esquerda ul {
+  list-style: none;
+  margin-bottom: 25px;
+  padding: 0;
+}
+
+#rastreabilidade-esquerda ul li {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+#rastreabilidade-esquerda ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+/* Botão */
+#rastreabilidade-esquerda a {
+  display: inline-block;
+  padding: 12px 22px;
+  background: #2e7d32;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#rastreabilidade-esquerda a:hover {
+  background: #256b29;
+}
+
+/* ============================= */
+/* LADO DIREITO                  */
+/* ============================= */
+
+#rastreabilidade-direita {
+  width: 45%;
+}
+
+#rastreabilidade-direita > p {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 14px;
+  color: #1f5e1f;
+}
+
+/* Card do CDF */
+#card-cdf {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-left: 6px solid #2e7d32;
+}
+
+#card-cdf p {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+#card-cdf p:last-child {
+  margin-bottom: 0;
+}
+
+/* ====================================== */
+/* RESPONSIVIDADE                         */
+/* ====================================== */
+
+/* Tablets e telas médias (até 900px) */
+@media (max-width: 900px) {
+  #rastreabilidade {
+    flex-direction: column;
+    padding: 50px 50px;
+    gap: 40px;
+  }
+
+  #rastreabilidade-esquerda,
+  #rastreabilidade-direita {
+    width: 100%;
+  }
+
+  #card-cdf {
+    padding: 20px;
+  }
+}
+
+/* Celulares grandes e médios (até 600px) */
+@media (max-width: 600px) {
+  #rastreabilidade {
+    padding: 40px 30px;
+  }
+
+  #rastreabilidade-esquerda h3 {
+    font-size: 1.6rem;
+  }
+
+  #rastreabilidade-esquerda p,
+  #rastreabilidade-direita > p {
+    font-size: 0.95rem;
+  }
+
+  #rastreabilidade-esquerda ul li {
+    font-size: 0.9rem;
+  }
+
+  #card-cdf {
+    padding: 18px;
+  }
+}
+
+/* Celulares pequenos (até 420px) */
+@media (max-width: 420px) {
+  #rastreabilidade {
+    padding: 30px 20px;
+  }
+
+  #rastreabilidade-esquerda h3 {
+    font-size: 1.4rem;
+  }
+
+  #rastreabilidade-esquerda a {
+    width: 100%;
+    text-align: center;
+  }
+}

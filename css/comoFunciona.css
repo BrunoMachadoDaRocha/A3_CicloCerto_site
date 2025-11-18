@@ -1,0 +1,110 @@
+/* ============================
+   SEÇÃO: COMO FUNCIONA
+   ============================ */
+
+#como-funciona {
+  padding: 60px 8%;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f9f9f9;
+  text-align: left;
+}
+
+#como-funciona h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #222;
+}
+
+#como-funciona > p {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 40px;
+}
+
+/* Container dos cards */
+.card-como-funciona {
+  display: flex;
+  justify-content: space-between;   /* 🔥 Ocupa toda largura */
+  align-items: stretch;
+  gap: 25px;
+  width: 100%;
+}
+
+/* Card ocupando largura proporcional */
+.card-como-funciona > div {
+  flex: 1;                           /* 🔥 Agora cada card ocupa o mesmo espaço */
+  background: #fff;
+  padding: 20px 18px;
+  border-radius: 12px;
+  min-height: 150px;                 /* Altura menor */
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+/* Hover dos cards */
+.card-como-funciona > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* Número grande */
+.card-como-funciona > div > p:first-child {
+  font-size: 26px;
+  font-weight: 700;
+  color: #2a7c47;
+  margin-bottom: 6px;
+}
+
+/* Título */
+.card-como-funciona h3 {
+  margin: 0 0 6px 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* Parágrafo */
+.card-como-funciona p:last-child {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.3;
+}
+
+#numero-card-1 {
+  padding: 15px;
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  background-color: #bdf2d0da;
+  border-radius: 5px;
+}
+
+#numero-card-2 {
+  padding: 15px;
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  background-color: #b1ffeb4a;
+  border-radius: 5px;
+}
+
+#numero-card-3 {
+  padding: 15px;
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  background-color: #aaffd060;
+  border-radius: 5px;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .card-como-funciona {
+    flex-direction: column;
+  }
+
+  .card-como-funciona > div {
+    width: 100%;
+  }
+}
